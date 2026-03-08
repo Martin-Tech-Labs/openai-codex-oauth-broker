@@ -1,0 +1,17 @@
+{
+  "name": "openai-codex-oauth-broker",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "codex-oauth-broker": "./bin/codex-oauth-broker.js"
+  },
+  "scripts": {
+    "start": "node ./bin/codex-oauth-broker.js serve",
+    "lint": "node -c ./bin/codex-oauth-broker.js"
+  },
+  "dependencies": {
+    "@mariozechner/pi-ai": "^0.55.3",
+    "commander": "^12.1.0"
+  }
+}
